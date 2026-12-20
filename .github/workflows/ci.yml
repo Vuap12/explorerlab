@@ -66,6 +66,7 @@ jobs:
           python -m pip install build
           python -m build --outdir "$RUNNER_TEMP/dist"
           python -m zipfile -l "$RUNNER_TEMP"/dist/*.whl | grep -q "explorerlab/web/index.html"
+          tar -tzf "$RUNNER_TEMP"/dist/*.tar.gz | grep -q "src/explorerlab/web/index.html"
       - name: Install the wheel into a clean environment
         run: |
           python -m venv "$RUNNER_TEMP/venv"
