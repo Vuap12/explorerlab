@@ -1,9 +1,17 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 ### Added
 
+- A wheel that carries its own front end: the built page ships inside the
+  package, so `pip install explorerlab` needs no node and no npm. CI builds the
+  wheel and the sdist that way, installs the wheel into a clean environment and
+  runs the end-to-end tests against it.
+- The README says what that means for each artifact: a wheel and an sdist built
+  after `tools/bundle_web.py` carry the page; one built from a checkout that has
+  not run it carries no page at all, and `serve` refuses to start with the
+  missing path and the build command.
 - Six more chains, eleven in all: Litecoin and Dogecoin (chainlab's specs) and
   Arbitrum One, OP Mainnet, Base and the Avalanche C-Chain, with Polygon now
   built in rather than declared in the example config. The EVM specs live in
