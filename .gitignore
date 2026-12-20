@@ -7,3 +7,4 @@ node_modules/
 web/dist/
 explorerlab.json
 *.sqlite3
+src/explorerlab/web/

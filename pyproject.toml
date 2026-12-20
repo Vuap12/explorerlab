@@ -39,7 +39,7 @@ Homepage = "https://github.com/simomistralii/explorerlab"
 where = ["src"]
 
 [tool.setuptools.package-data]
-explorerlab = ["web/*"]
+explorerlab = ["web/*", "web/static/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

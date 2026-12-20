@@ -18,15 +18,23 @@ from explorerlab.app import ExplorerApp
 
 
 def default_web_root() -> Path:
-    """Where the built front end lives: ``$EXPLORERLAB_WEB``, or this checkout."""
+    """Where the built front end lives.
+
+    ``$EXPLORERLAB_WEB`` if set; then the copy packaged in the wheel; then the
+    checkout's ``web/dist``, but only when this really is a checkout, so an
+    installed package does not point at a directory that cannot exist.
+    """
     override = os.environ.get("EXPLORERLAB_WEB")
     if override:
         return Path(override).expanduser()
     here = Path(__file__).resolve()
-    for candidate in (here.parents[2] / "web" / "dist", here.parent / "web"):
-        if (candidate / "index.html").is_file():
-            return candidate
-    return here.parents[2] / "web" / "dist"
+    packaged = here.parent / "web"
+    if (packaged / "index.html").is_file():
+        return packaged
+    checkout = here.parents[2]
+    if (checkout / "pyproject.toml").is_file():
+        return checkout / "web" / "dist"
+    return packaged
 
 
 def build(
