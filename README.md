@@ -62,17 +62,20 @@ and does not fork the adapters.
 
 ## ⟡ Quick start
 
-explorerlab is not on PyPI: install it from this repository. It needs
-[chainlab](https://pypi.org/project/chainlab/) 0.3.0 or later, which pip fetches.
+explorerlab is on PyPI. `pip install explorerlab` gives you the CLI and the JSON
+API, and pip fetches [chainlab](https://pypi.org/project/chainlab/) 0.3.0 or
+later with it. The browser UI is built from a checkout, by the npm step at the
+end of this block.
 
 ```bash
-git clone https://github.com/simomistralii/explorerlab
-cd explorerlab
-pip install -e .                 # also installs chainlab>=0.3.0
-cd web && npm ci && npm run build && cd ..
+pip install explorerlab
 cp explorerlab.example.json explorerlab.json   # then edit the endpoints
 explorerlab check --config explorerlab.json    # asks each node for its height
 explorerlab serve --config explorerlab.json    # http://127.0.0.1:8090
+
+# for the browser UI, from a checkout instead of from pip:
+git clone https://github.com/simomistralii/explorerlab
+cd explorerlab && pip install -e . && cd web && npm ci && npm run build && cd ..
 ```
 
 `python -m explorerlab` works as well as the `explorerlab` command.
