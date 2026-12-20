@@ -40,8 +40,8 @@ protect.
 ## Reporting a vulnerability
 
 Use GitHub's private vulnerability reporting: the **Security** tab of this repository,
-then **Report a vulnerability**. If that button is not shown, email **iamsimoka@gmail.com** with the
-subject `[security] explorerlab`. Please do not open a public issue for a vulnerability.
+then **Report a vulnerability**. That button is the only reporting channel: there is no security
+email address. Please do not open a public issue for a vulnerability.
 A wrong value or a crash with no security consequence is welcome as a normal issue.
 
 The [shared security policy](https://github.com/simomistralii/.github/blob/main/SECURITY.md) says what to include and what happens next.
