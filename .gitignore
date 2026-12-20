@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 node_modules/
 web/dist/
+dist/
 explorerlab.json
 *.sqlite3
 src/explorerlab/web/
