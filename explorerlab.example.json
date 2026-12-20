@@ -1,0 +1,34 @@
+{
+  "networks": ["bitcoin", "ethereum", "bnb", "polygon", "solana"],
+  "chains": {
+    "bitcoin": {
+      "endpoint": "http://127.0.0.1:18443",
+      "cookie_file": "~/.bitcoin/regtest/.cookie"
+    },
+    "ethereum": {
+      "endpoints": ["http://127.0.0.1:8545"]
+    },
+    "bnb": {
+      "endpoint": "http://127.0.0.1:8546"
+    },
+    "polygon": {
+      "endpoint": "http://127.0.0.1:8547"
+    },
+    "solana": {
+      "endpoint": "http://127.0.0.1:8899"
+    }
+  },
+  "chain_specs": [
+    {
+      "key": "polygon",
+      "kind": "evm",
+      "name": "Polygon",
+      "symbol": "POL",
+      "network": "mainnet",
+      "default_endpoint": "http://127.0.0.1:8547",
+      "decimals": 18,
+      "chain_id": 137,
+      "finality_depth": 128
+    }
+  ]
+}
