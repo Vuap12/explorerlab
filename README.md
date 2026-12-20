@@ -105,7 +105,7 @@ wheel this way, installs it into a clean environment and runs the end-to-end
 tests against it.
 
 What that means for you: a wheel built this way, and the sdist built from the
-same tree, both carry the built page, so `pip install explorerlab` needs no node
+same tree, both carry the built page, so an install of the package needs no node
 and no npm. A wheel or sdist built from a checkout that has not run
 `bundle_web.py` carries no page at all, and `serve` refuses to start with the
 missing path and the build command rather than serving a blank screen.
