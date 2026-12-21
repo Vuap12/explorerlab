@@ -46,7 +46,8 @@ def test_the_readme_shows_every_figure_and_links_nothing_that_does_not_exist() -
         assert (ROOT / target).exists(), target
 
 
-def test_the_readme_claims_no_pip_install_from_pypi() -> None:
+def test_the_readme_installs_from_pypi() -> None:
+    """The quick start points at the index once the release is live."""
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "pip install explorerlab" not in readme
-    assert "not on PyPI" in readme
+    assert "pip install explorerlab" in readme
+    assert "not on PyPI" not in readme
