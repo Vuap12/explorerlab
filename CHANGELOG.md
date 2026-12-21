@@ -1,3 +1,8 @@
+## 0.2.1 (2026-12-21)
+
+Documentation only: 0.2.0's PyPI page carried the pre-release README, which
+described installing from a checkout. No code changed.
+
 # Changelog
 
 ## 0.2.0

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "explorerlab"
-version = "0.2.0"
+version = "0.2.1"
 description = "A trustless block explorer for eleven chains: reads blocks, transactions and addresses from nodes you configure, with no explorer API and no hosted indexer."
 readme = "README.md"
 requires-python = ">=3.10"
